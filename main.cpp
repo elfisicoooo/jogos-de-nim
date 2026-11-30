@@ -48,7 +48,7 @@ struct Pilha {
     std::map <int, int> pilhas;
     int tipo_de_jogo;
     void gerar(char& jogo) {
-        tipo_de_jogo = jogo;
+        tipo_de_jogo = jogo - '1';
         if (jogo == '1') {
             for (int i = 0; i < 3; i ++) {
                 pilhas[i + 1] = 5;
