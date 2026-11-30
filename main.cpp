@@ -80,10 +80,10 @@ struct Pilha {
     }
 
     void retirar(char pilha_que_devemos_retirar, char quant_pecas) {
-        while (pilhas[(int)pilha_que_devemos_retirar - 48] < (int)quant_pecas - 48) {
+        while (pilhas[pilha_que_devemos_retirar - '0'] < quant_pecas - '0') {
             std::cout << "Não foi possível retirar essa quantidade de pecas da pilha.\n";
             
-            if (pilhas[(int)pilha_que_devemos_retirar - 48] == 0) {
+            if (pilhas[pilha_que_devemos_retirar - '0'] == 0) {
                 std::cout << "Escolha outra pilha para retirar essa quantidade de peças: ";
                 defina_opcao(pilha_que_devemos_retirar, tipo_de_jogo + 2);
 
@@ -93,7 +93,7 @@ struct Pilha {
             }
         }
 
-        pilhas[(int)pilha_que_devemos_retirar - 48] -= (int)quant_pecas - 48;
+        pilhas[pilha_que_devemos_retirar - '0'] -= quant_pecas - '0';
     }
 
     bool ha_vencedor() {
