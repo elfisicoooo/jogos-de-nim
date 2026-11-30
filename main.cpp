@@ -6,7 +6,7 @@
 void exiba_menu_principal() {
     std::cout << "============================================================================\n";
     std::cout << "SEJAM BEM VINDOS AOS JOGOS DE NIM!!!\n\n";
-    std::cout << "Nesses jogos para dois jogadores, vocês revezarao retirando peças de pilhas, \ne ganha quem retirar a ultima peca. \nEm cada vez, o jogador deve retirar 1 ou 2 pecas de somente uma pilha.\n";
+    std::cout << "Nesses jogos para dois jogadores, vocês revezarao retirando peças de pilhas, \ne ganha quem retirar a ultima peca. \n\nEm cada vez, o jogador deve retirar 1 ou 2 pecas de somente uma pilha.\n";
     std::cout << "============================================================================\n";
     std::cout << "O que vocês desejam fazer?\n\n";
     std::cout << "1) Jogar;\n";
